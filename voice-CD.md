@@ -1,0 +1,2 @@
+Voice memorandum is a very practical and easy-to-use tool. It can be used as a recording pen to record things that are easily forgotten, anytime, anywhere, or to record, listen and play back when we play a musical instrument or make a speech. It has played a certain role in our life. Let's record the dribs and drabs in our lives with voice memorandum.
+telephone number :006-141-68888376
